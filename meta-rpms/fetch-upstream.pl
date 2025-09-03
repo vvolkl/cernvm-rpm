@@ -7,6 +7,10 @@ use Data::Dumper;
 use English;
 use File::Basename;
 
+use Cwd qw( abs_path );
+use File::Basename qw( dirname );
+use lib dirname( abs_path( $0 ) );
+
 my $VERSION = 0.1;
 
 sub main::HELP_MESSAGE {
